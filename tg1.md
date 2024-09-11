@@ -42,3 +42,5 @@ Caso de uso: Participar de videochamadas para solução de problemas
 4.	Problema é discutido e solução é proposta.
 5.	Funcionário salva a gravação e anotações.
 6.	O processo é concluído com a execução da solução.
+________________________________________
+
