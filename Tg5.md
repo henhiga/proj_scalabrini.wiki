@@ -30,4 +30,6 @@ Gerenciamento de Usuários
 
 Administra a criação, atualização e exclusão de contas de usuário.
 Conectado ao Banco de Dados para armazenamento de dados e ao Autenticador para validar alterações de permissões.
-![image](https://github.com/user-attachments/assets/4b4e8fb5-d2ad-41ee-aefd-bb11ce8067ad)
+![image](https://github.com/user-attachments/assets/5e29bee3-316f-4eac-b4a5-f8e4fdf505d4)
+
+
